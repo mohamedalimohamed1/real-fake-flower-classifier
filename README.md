@@ -271,9 +271,3 @@ README_GITHUB_DRAFT.md
 * Improve the GUI layout and user feedback messages
 * Add stronger error handling for missing dataset or model files
 * Extend the system to other e-commerce product image categories
-
-## Author
-
-Mazcuud Ali
-
-GitHub: @mazcuudali9
