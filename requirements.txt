@@ -1,0 +1,8 @@
+﻿torch
+torchvision
+Pillow
+customtkinter
+matplotlib
+seaborn
+scikit-learn
+numpy
